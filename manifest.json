@@ -4,7 +4,7 @@
   "name": "External File Warning",
   "version": "1.2",
   "description": "Warns users when interacting with externally owned files or forms.",
-  "update_url": "https://kbbush.github.io/ExternalGoogleFileWarningTest/update.xml",
+  "update_url": "https://kbbush.github.io/ExternalGoogleFileWarning/update.xml",
   "permissions": [
     "storage"
   ],
