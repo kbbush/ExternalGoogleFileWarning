@@ -45,7 +45,7 @@ Google Workspace organizations, particularly Google Workspace for Education orga
 <br>
 <br>
 <h3>Customize the alert text</h3>
-As of v1.2, this extension allows admins to customize the alert notification. To do this, add this to the "Policy for extensions" setting:
+As of v1.2, this extension allows admins to customize the alert notification. To do this, add this JSON to the "Policy for extensions" setting:
 <pre><code>
 {
  "externalFileWarning": {
