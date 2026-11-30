@@ -44,6 +44,18 @@ Google Workspace organizations, particularly Google Workspace for Education orga
   </ul></ol>
 <br>
 <br>
+<h3>Customize the alert text</h3>
+As of v1.2, this extension allows admins to customize the alert notification. To do this, add this to the "Policy for extensions" setting:
+<pre><code>
+{
+ "externalFileWarning": {
+  "Value": "Your custom warning text here."
+ },
+  "formWarningMessage": {
+    "Value": "Your custom warning text here. {details}"
+  }
+}
+</code></pre>
 <h3>Disclaimer</h3>
 This Chrome extension is provided "as is" and "as available," without any warranties of any kind, either express or implied. This Chrome extension was developed using Gemini 3.1 Pro and 4 Hydrogen.<br>
 <br>
