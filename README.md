@@ -59,7 +59,7 @@ As of v1.2, this extension allows admins to customize the alert notification. To
 Do not remove the <code>{details}</code> snippet from the JSON.<br>
 <br>
 <h3>Disclaimer</h3>
-This Chrome extension is provided "as is" and "as available," without any warranties of any kind, either express or implied. This Chrome extension was developed using Gemini 3.1 Pro and 4 Hydrogen.<br>
+This Chrome extension is provided "as is" and "as available," without any warranties of any kind, either express or implied. This Chrome extension was developed using Gemini 3.1 Pro, 4 Hydrogen, 4 Neon, and 4 Carbon.<br>
 <br>
 This extension operates strictly on a read-only basis and does not modify, alter, or manipulate data on any website. All processing occurs locally within your browser; this extension does not collect, transmit, or share any user or browsing data with the publisher/author(s) or any third parties.<br>
 <br>
