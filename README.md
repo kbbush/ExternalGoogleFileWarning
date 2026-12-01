@@ -55,7 +55,8 @@ As of v1.2, this extension allows admins to customize the alert notification. To
     "Value": "Your custom warning text here. {details}"
   }
 }
-</code></pre><br>
+</code></pre>
+Do not remove the <code>{details}</code> snippet from the JSON.<br>
 <br>
 <h3>Disclaimer</h3>
 This Chrome extension is provided "as is" and "as available," without any warranties of any kind, either express or implied. This Chrome extension was developed using Gemini 3.1 Pro and 4 Hydrogen.<br>
